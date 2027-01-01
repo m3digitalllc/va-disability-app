@@ -5,7 +5,7 @@
 <!-- ============================================================ -->
 <!-- schema_version: 1.1                                          -->
 <!-- generated_at: 2026-04-29T00:00:00Z                           -->
-<!-- generated_from_hash: 0ebb41ebeeb4                            -->
+<!-- generated_from_hash: e294ce17cec5                            -->
 <!-- ============================================================ -->
 
 # Security Context: va-claims-assistant
@@ -29,7 +29,7 @@ date, regenerate it by running the `security-context-setup` skill.
 | **Primary stack** | python / fastapi |
 | **User population** | internal_only |
 | **Compliance regimes** | HIPAA (in_progress, role n_a), CCPA/CPRA (in_progress, secondary), SOC2 (in_progress, secondary) |
-| **Last reviewed** | 2026-04-29 |
+| **Last reviewed** | 2027-01-01 |
 | **Review cadence** | every 90 days |
 
 ---
